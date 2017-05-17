@@ -1,0 +1,3 @@
+1. This tool is provided as is with no warranty (implied or otherwise). Use at your own risk. 
+2. I am NOT a professional programmer. I am a Systems Administrator that loves scripting. I am sure I broke some rules somewhere....feel free to submit a code change if you think it will make it better.
+3. There are concepts and code contained in this tool that is publicly available elsewhere on the internet. The large majority of these are heavily modified to suit my needs however I will do my best to post links on the inspiration page.
