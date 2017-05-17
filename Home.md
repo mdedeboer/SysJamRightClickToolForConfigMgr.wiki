@@ -27,8 +27,12 @@ This tool is primarily coded with Sapien PowerShell Studio. As a result, you wil
 14. Remote Add/Remove Programs
 And more!
 
+**ScreenShots**
+![](https://github.com/mdedeboer/SysJamRightClickToolForConfigMgr/blob/master/Screenshots/SysJam%20RightClick%20Tool%20For%20Configuration%20Manager.jpg?raw=true)
+
 **Disclamer**
 [Disclaimer](https://github.com/mdedeboer/SysJamRightClickToolForConfigMgr/wiki/Disclaimer)
 
 **Inspiration**
 [Inspiration](https://github.com/mdedeboer/SysJamRightClickToolForConfigMgr/wiki/Inspiration)
+
