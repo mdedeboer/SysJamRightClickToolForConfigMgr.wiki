@@ -1,16 +1,16 @@
-Project Description
+**Project Description**
 Configuration Manager Client Powershell Right Click Tool
 
-Summary
+**Summary**
 This tool started as a way to combine as many client tasks for a Configuration Manager administrator into one window. Throughout the development of the initial version my knowledge of powershell changed, so you will see different quality of code throughout.
 
-Goal
+**Goal**
 The goal of this project initially was to learn the power of powershell. The result turned out much better than I expected, and my colleagues have encouraged me to publish it. Enjoy! The goal of learning the power of powershell still remains...I hope this tool will assist with that. You can also find more powershell tips over at my blog: http://sysjam.wordpress.com
 
-Toolset
+**Toolset**
 This tool is primarily coded with Sapien PowerShell Studio. As a result, you will find that the form data is largely auto-generated. 
 
-Features
+**Features**
 1. View Running Jobs
 2. Remote Task Manager
 3. View and Trigger installations of Windows Updates
@@ -27,8 +27,8 @@ Features
 14. Remote Add/Remove Programs
 And more!
 
-Disclamer
-Disclaimer
+**Disclamer**
+[Disclaimer](https://github.com/mdedeboer/SysJamRightClickToolForConfigMgr/wiki/Disclaimer)
 
-Inspiration
-Inspiration
+**Inspiration**
+[Inspiration](https://github.com/mdedeboer/SysJamRightClickToolForConfigMgr/wiki/Inspiration)
